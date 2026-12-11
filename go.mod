@@ -6,7 +6,7 @@ require (
 	github.com/creack/pty v1.1.24
 	github.com/google/go-cmp v0.7.0
 	github.com/matryer/is v1.4.1
-	github.com/snapcore/secboot v0.0.0-20260410084611-3f8b98c2db70
+	github.com/snapcore/secboot v0.0.0-20261211061354-dde118cd752c
 	github.com/snapcore/snapd v0.0.0-20260427144342-788090b139d3
 	github.com/urfave/cli/v3 v3.6.2
 	golang.org/x/term v0.43.0
@@ -19,7 +19,7 @@ require (
 	github.com/canonical/go-kbkdf v0.0.0-20250104172618-3b1308f9acf9 // indirect
 	github.com/canonical/go-password-validator v0.0.0-20250617132709-1b205303ca54 // indirect
 	github.com/canonical/go-sp800.90a-drbg v0.0.0-20210314144037-6eeb1040d6c3 // indirect
-	github.com/canonical/go-tpm2 v1.16.2 // indirect
+	github.com/canonical/go-tpm2 v1.17.0 // indirect
 	github.com/canonical/tcglog-parser v0.0.0-20240924110432-d15eaf652981 // indirect
 	github.com/chai2010/gettext-go v1.0.3 // indirect
 	github.com/godbus/dbus/v5 v5.1.0 // indirect
